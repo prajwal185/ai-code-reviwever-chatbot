@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Review Bot",
+  "description": "An intelligent bot that automatically reviews your GitHub pull requests using the Gemini API. Paste your code diff to receive an expert-level code review focusing on quality, bugs, and best practices.",
+  "requestFramePermissions": []
+}
